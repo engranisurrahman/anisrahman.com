@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Anisur Rahman - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between p-4 shadow bg-white sticky top-0 z-50">
+    <h1 class="text-xl font-bold">Md. Anisur Rahman</h1>
+    <div class="hidden md:flex gap-6">
+      <a href="#home" class="hover:text-blue-600">Home</a>
+      <a href="#profile" class="hover:text-blue-600">Profile</a>
+      <a href="#experience" class="hover:text-blue-600">Experience</a>
+      <a href="#publications" class="hover:text-blue-600">Publications</a>
+      <a href="#certifications" class="hover:text-blue-600">Certifications</a>
+      <a href="#contact" class="hover:text-blue-600">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="flex flex-col items-center justify-center text-center py-20 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <img src="profile.jpg" alt="Anisur Rahman" class="w-32 h-32 rounded-full border-4 border-white mb-4" />
+    <h2 class="text-3xl font-bold">Deputy General Manager & Head of IT</h2>
+    <p class="max-w-2xl mt-2">
+      Experienced IT leader with 17 years of expertise in IT governance, cybersecurity, and cloud infrastructure.
+    </p>
+    <div class="mt-4 flex gap-4">
+      <a href="#contact" class="px-4 py-2 bg-white text-blue-600 rounded-lg font-semibold">Contact Me</a>
+      <a href="CV_AnisurRahman.pdf" download class="px-4 py-2 border border-white rounded-lg font-semibold">Download CV</a>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="profile" class="p-8 max-w-5xl mx-auto">
+    <h3 class="text-2xl font-semibold mb-4">Profile</h3>
+    <p>
+      I am passionate about leveraging AI and predictive analytics to improve IT efficiency and security. 
+      My objective is to pursue a PhD in Computer Science with a focus on AI, Machine Learning, and Cybersecurity.
+    </p>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="p-8 bg-gray-100">
+    <h3 class="text-2xl font-semibold mb-4">Professional Experience</h3>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-4 bg-white rounded-lg shadow">
+        <h4 class="font-bold">Deputy General Manager & Head of IT</h4>
+        <p class="text-sm text-gray-600">ShopUp | 2024 - Present</p>
+        <p class="mt-2">Leading IT governance, cybersecurity, and cloud strategies for 4,000+ users across multiple regions.</p>
+      </div>
+      <div class="p-4 bg-white rounded-lg shadow">
+        <h4 class="font-bold">Lead Manager & Head of IT</h4>
+        <p class="text-sm text-gray-600">ShopUp | 2020 - 2024</p>
+        <p class="mt-2">Managed enterprise-scale IT transformation, compliance, and security operations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section id="publications" class="p-8 max-w-5xl mx-auto">
+    <h3 class="text-2xl font-semibold mb-4">Publications</h3>
+    <ul class="list-disc ml-6 space-y-2">
+      <li>
+        Rahman, M. A., Sahidullah, M., & Konok, F. K. (2025). Real-time threat analysis...
+        <a href="https://doi.org/10.5120/ijca2025924444" class="text-blue-600">Read more</a>
+      </li>
+      <li>
+        Abujar, S., Shahin, M. S. I., Rahman, A., & Sattar, A. (2017). State of the art research for Bangla text to speech...
+        <a href="https://doi.org/10.5120/ijca2017914650" class="text-blue-600">Read more</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="p-8 bg-gray-100">
+    <h3 class="text-2xl font-semibold mb-4">Certifications</h3>
+    <div class="grid md:grid-cols-3 gap-4">
+      <div class="p-4 bg-white rounded-lg shadow">AWS Certified DevOps Engineer</div>
+      <div class="p-4 bg-white rounded-lg shadow">PMP - Project Management Professional</div>
+      <div class="p-4 bg-white rounded-lg shadow">ISO/IEC 27001 Lead Implementer</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="p-8 max-w-5xl mx-auto text-center">
+    <h3 class="text-2xl font-semibold mb-4">Contact</h3>
+    <p>Email: anisur190101rahman@gmail.com</p>
+    <p>Mobile: +880 1716-883956</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/engranisurrahman" class="text-blue-600">Profile</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-white border-t mt-8">
+    <p>© <span id="year"></span> Md. Anisur Rahman. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
